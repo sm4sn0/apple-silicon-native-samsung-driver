@@ -24,7 +24,7 @@ Open **Image Capture**, select **ESCL Test Scanner** under **Shared**, and click
    /usr/bin/perl escl-test-scanner.pl --ssip 192.168.1.50
    ```
 
-3. Open **Image Capture** and choose **Samsung SSIP Bridge**. Click **Overview**, select the scan area, and click **Scan**. The prototype requests A4 grayscale at 150 DPI over TCP 9400 and serves the JPEG through eSCL on local TCP port 8765. The updated A4 overview still needs verification on the physical M2675FN.
+3. Open **Image Capture** and choose **Samsung SSIP Bridge**. Click **Overview**, select the scan area, and click **Scan**. The prototype requests A4 grayscale at 150 DPI over TCP 9400 and serves the JPEG through eSCL on local TCP port 8765. On an Apple Silicon M1 running macOS 26.6, Image Capture displayed the A4 overview and saved a full-page scan from a physical M2675FN over Ethernet. The bridge returned 1240 × 1754-pixel JPEGs at 150 DPI.
 
 For troubleshooting, add `--save-jpeg "$HOME/Desktop"` after the IP address to save the JPEG returned by the bridge. Run one bridge instance at a time because the modes share port 8765.
 
